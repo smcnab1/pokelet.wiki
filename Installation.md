@@ -29,9 +29,9 @@ Continue with [First launch](https://github.com/smcnab1/pokelet/wiki/Getting-Sta
 
 ## Update an existing installation
 
-Public releases, including Beta 3, use manual updates. Download and verify the new installer, quit Pokelet, then follow the installation steps above to replace the copy in Applications. Your saved settings and shortcut carry over.
+If you use Beta 3 or earlier, download and verify an update-enabled beta, quit Pokelet, then follow the steps above to replace the copy in Applications. Your saved settings and shortcut carry over.
 
-Automatic checks and in-app installation will require a signed build configured for Sparkle updates. See [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates) for where to check for new versions and read release notes.
+Starting with Beta 4, signed beta builds can check for and install beta updates from **Pokelet Studio → Updates**. See [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates) for the steps.
 
 ## Uninstall
 

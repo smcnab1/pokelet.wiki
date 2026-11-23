@@ -30,7 +30,7 @@ Often, but it depends on the capture application. Test full-display capture and 
 
 ## Will Pokelet update itself?
 
-Public releases, including Beta 3, use manual updates. Check [GitHub Releases](https://github.com/smcnab1/pokelet/releases) for newer installers and read the accompanying notes before upgrading. See [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates) for the steps and future signed update options.
+Starting with Beta 4, signed beta builds can check for updates in **Pokelet Studio → Updates**. Background checks are optional and you choose when to install. If you use Beta 3 or earlier, install a verified update-enabled beta manually once. See [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates) for the steps.
 
 ## Where do I suggest features?
 
