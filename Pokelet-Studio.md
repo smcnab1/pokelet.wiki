@@ -11,6 +11,7 @@ Pokelet Studio is the app's settings and preview window. Open it from the hand i
 | **Sounds** | Choose a built-in sound or import audio; set volume and playback behaviour. |
 | **Presenter effects** | Enable Presenter Arm and adjust its appearance. |
 | **General** | Set the global shortcut, login behaviour, pointer restoration and other app settings. |
+| **Updates** | See your installed version and build, open GitHub Releases for manual downloads, and read **What’s New & Version History…** offline. See [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates). |
 | **About / Help & Feedback** | Open bug and feature forms; copy diagnostics to share deliberately. |
 
 Studio has a live preview. You can turn the live pointer off while experimenting with the stage preview.

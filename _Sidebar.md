@@ -5,6 +5,7 @@
 **Get started**
 
 - [Installation](https://github.com/smcnab1/pokelet/wiki/Installation)
+- [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates)
 - [First launch](https://github.com/smcnab1/pokelet/wiki/Getting-Started)
 - [Verify a download](https://github.com/smcnab1/pokelet/wiki/Verifying-Downloads)
 

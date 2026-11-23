@@ -6,13 +6,14 @@
 
 Choose an animated finger, cat paw, foam finger or comic arrow. Adjust the appearance, add click effects and optional sounds, or use Presenter Arm for a distinctive on-screen pointer.
 
-Pokelet runs locally and does not require an account. The app has no telemetry or built-in background updater. It supports **macOS 14 or later** on Apple silicon and Intel; consult the latest release for testing limitations and installation instructions.
+Pokelet runs locally and does not require an account. The app has no telemetry. It supports **macOS 14 or later** on Apple silicon and Intel; consult the latest release for testing limitations and installation instructions.
 
 ## Start here
 
 | I want to…                             | Guide                                                                                        |
 | -------------------------------------- | -------------------------------------------------------------------------------------------- |
 | Download and install Pokelet           | [Installation](https://github.com/smcnab1/pokelet/wiki/Installation)                         |
+| Update Pokelet or see what’s new       | [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates)                             |
 | Enable the pointer for the first time  | [First launch](https://github.com/smcnab1/pokelet/wiki/Getting-Started)                      |
 | Understand Studio and all the settings | [Pokelet Studio](https://github.com/smcnab1/pokelet/wiki/Pokelet-Studio)                     |
 | Choose how the pointer appears         | [Pointer modes](https://github.com/smcnab1/pokelet/wiki/Pointer-Modes)                       |

@@ -18,7 +18,7 @@ No. Pokelet is independent of Pokey and is not affiliated with its developer.
 
 ## Does it collect usage data?
 
-The macOS app runs locally, without an account, telemetry or a background updater. See the [privacy policy](https://github.com/smcnab1/pokelet/blob/main/PRIVACY.md) for details about settings, optional sound imports and feedback links.
+The macOS app runs locally, without an account or telemetry. See the [privacy policy](https://github.com/smcnab1/pokelet/blob/main/PRIVACY.md) for details about settings, optional sound imports, feedback links and software update checks in supported builds.
 
 ## Does it need Accessibility permissions?
 
@@ -30,7 +30,7 @@ Often, but it depends on the capture application. Test full-display capture and 
 
 ## Will Pokelet update itself?
 
-No. Check [GitHub Releases](https://github.com/smcnab1/pokelet/releases) for newer installers. Read the accompanying notes before upgrading.
+Public releases, including Beta 3, use manual updates. Check [GitHub Releases](https://github.com/smcnab1/pokelet/releases) for newer installers and read the accompanying notes before upgrading. See [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates) for the steps and future signed update options.
 
 ## Where do I suggest features?
 
