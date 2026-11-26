@@ -29,9 +29,9 @@ Continue with [First launch](https://github.com/smcnab1/pokelet/wiki/Getting-Sta
 
 ## Update an existing installation
 
-If you use Beta 3 or earlier, download and verify an update-enabled beta, quit Pokelet, then follow the steps above to replace the copy in Applications. Your saved settings and shortcut carry over.
+To switch from beta to stable, download and verify the stable DMG, quit Pokelet, replace the copy in Applications, then reopen it. Your settings and shortcut carry over. **Studio → Updates** will show that Pokelet checks for stable releases.
 
-Starting with Beta 4, signed beta builds can check for and install beta updates from **Pokelet Studio → Updates**. See [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates) for the steps.
+For subsequent updates on the same channel, see [Update Pokelet](https://github.com/smcnab1/pokelet/wiki/Updates).
 
 ## Uninstall
 

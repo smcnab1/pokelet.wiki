@@ -1,14 +1,14 @@
 # Update Pokelet
 
-Open **Pokelet Studio → Updates** to see your installed version and build. Pokelet Beta 4 and later signed beta builds can check for and install beta updates in Studio. If you use Beta 3 or earlier, install a verified update-enabled beta from GitHub Releases once.
+Open **Pokelet Studio → Updates** to see your installed version and build. Signed stable and beta builds check their own channel. The channel is shown below the installed build.
 
-## Update from Beta 3 or earlier
+## Move from beta to stable
 
-1. Select **Download from GitHub Releases** in Updates, or open [GitHub Releases](https://github.com/smcnab1/pokelet/releases) directly. Compare the installed version and build with the release notes and choose the latest suitable release. Betas are marked **Pre-release**.
+1. Open [GitHub Releases](https://github.com/smcnab1/pokelet/releases) directly. Compare the installed version and build with the release notes and choose the stable release. GitHub marks betas **Pre-release**.
 2. Download the `.dmg` and its matching verification files from that release. Follow [Verify a download](https://github.com/smcnab1/pokelet/wiki/Verifying-Downloads) before opening the installer.
 3. Quit Pokelet, then follow [Installation](https://github.com/smcnab1/pokelet/wiki/Installation) to replace the copy in Applications and reopen it. Your saved settings and shortcut carry over.
 
-## Check for and install a beta update
+## Check for an update on your installed channel
 
 1. Open **Pokelet Studio → Updates** and select **Check for Updates…**.
 2. If an update is available, read its release notes and choose **Install Update**. When the download is ready, select **Install and Relaunch**.
